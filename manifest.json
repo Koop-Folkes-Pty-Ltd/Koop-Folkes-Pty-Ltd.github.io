@@ -1,0 +1,17 @@
+{
+  "site": "koop-folkes.com.au",
+  "brandVersion": "1.1.0",
+  "generatedAt": "2026-09-01T00:00:00+10:00",
+  "files": [
+    {"name":"404.html","bytes":935,"sha256":"8c3a843829764bd735354b539374d9279e62a0e1a0a8e147a85948d43d6cf155"},
+    {"name":"CNAME","bytes":19,"sha256":"028c6f502bdfc9986b27c1926b7898786f37895f3088b1cdc481de50f090c92a"},
+    {"name":"apple-touch-icon.png","bytes":22467,"sha256":"80d26c289742adbb09d49231ced92f06027e848453dc13bff6f659d710d3e494"},
+    {"name":"brand-mark.png","bytes":21355,"sha256":"909e201a4c29f0cfcd2e7894a419981e6a227b2ca86de524f81e3a92abc63a26"},
+    {"name":"favicon.svg","bytes":21416,"sha256":"b9c9df42c05f356fe7d85565a3408751830519c8bf7d9a53a0c0e6755a60de61"},
+    {"name":"index.html","bytes":1729,"sha256":"601d2728655b81967e6465e20421523b5c848ba63a4ab95da4eb78392ef61bbb"},
+    {"name":"robots.txt","bytes":72,"sha256":"1bc54287365649db4ed67c64cd6969df3efe245f5a847f0613959dd28db14d08"},
+    {"name":"sitemap.xml","bytes":170,"sha256":"972f54b834d7b9caf7d10f491a02faaec88e3c88e764d4676982b5005d8d3c11"},
+    {"name":"social-preview.png","bytes":24549,"sha256":"bd34026e93ea3ca5b4cecc24b7177050420271641c26ca7d346a4d0f22ef38d4"},
+    {"name":"styles.css","bytes":3093,"sha256":"7e7005de7b1038483298595dfc76d4e4dc0fcc2caea42aee783350fc15e4ea9d"}
+  ]
+}

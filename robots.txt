@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://koop-folkes.com.au/sitemap.xml
